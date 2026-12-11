@@ -51,7 +51,8 @@ Name: Purchases, dtype: int64
 Actual Purchases: [45, 80]
 Predicted Purchases: [54.69 78.31]
 
-Model Evaluation
+
+
 Mean Absolute Error: 5.688935281837161
 R2 Score: 0.8419949497487638
 
