@@ -1,1 +1,59 @@
+CUSTOMER PURCHASE DATA
+       Product   Category  Price  Discount  Purchases
+0    Face Wash   Skincare    200        10         50
+1    Sunscreen   Skincare    350        15         80
+2  Moisturizer   Skincare    400         5         60
+3      Shampoo   Haircare    250        10         40
+4     Lipstick  Cosmetics    300        20         90
+5    Face Wash   Skincare    200         5         55
+6    Sunscreen   Skincare    350        10         85
+7  Moisturizer   Skincare    400        15         65
+8      Shampoo   Haircare    250         5         45
+9     Lipstick  Cosmetics    300        10         95
+
+Total Records: 10
+
+Missing Values:
+Product      0
+Category     0
+Price        0
+Discount     0
+Purchases    0
+dtype: int64
+
+Statistical Analysis:
+            Price   Discount  Purchases
+count   10.000000  10.000000  10.000000
+mean   300.000000  10.500000  66.500000
+std     74.535599   4.972145  19.727308
+min    200.000000   5.000000  40.000000
+25%    250.000000   6.250000  51.250000
+50%    300.000000  10.000000  62.500000
+75%    350.000000  13.750000  83.750000
+max    400.000000  20.000000  95.000000
+
+Popular Products:
+Product
+Lipstick       185
+Sunscreen      165
+Moisturizer    125
+Face Wash      105
+Shampoo         85
+Name: Purchases, dtype: int64
+
+Category-wise Purchases:
+Category
+Cosmetics    185
+Haircare      85
+Skincare     395
+Name: Purchases, dtype: int64
+
+Actual Purchases: [45, 80]
+Predicted Purchases: [54.69 78.31]
+
+Model Evaluation
+Mean Absolute Error: 5.688935281837161
+R2 Score: 0.8419949497487638
+
+Predicted purchases for new product: 74.48
 
